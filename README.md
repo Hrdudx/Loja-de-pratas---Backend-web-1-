@@ -44,9 +44,6 @@
     </ul>
 </section>
 
-<footer>
-    <p>Desenvolvido por Hayyra Eduarda • 2026</p>
-</footer>
 
 </body>
 </html>
